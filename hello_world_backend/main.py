@@ -32,15 +32,3 @@ def hello() -> dict:
 def f1_test() -> dict:
     """Return a minimal JSON payload for the /f1/test endpoint."""
     return {"version": "f1", "status": "ok"}
-
-
-# PUBLIC_INTERFACE
-@app.get(
-    "/j1/test",
-    summary="J1 test endpoint",
-    description='Returns {"version":"j1","status":"ok"} for a simple connectivity/version test.',
-    tags=["j1"],
-)
-def j1_test() -> dict:
-    """Return a minimal JSON payload for the /j1/test endpoint."""
-    return {"version": "j1", "status": "ok"}
